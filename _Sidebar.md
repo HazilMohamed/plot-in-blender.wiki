@@ -1,3 +1,4 @@
-- [Home](https://github.com/HazilMohamed/plot-in-blender/wiki)
-- [What it is?](https://github.com/HazilMohamed/plot-in-blender/wiki/What-it-is?)
-- [Installation and Usage](https://github.com/HazilMohamed/plot-in-blender/wiki/Installation-and-Usage)
+### Table of Contents
+#### [Home](https://github.com/HazilMohamed/plot-in-blender/wiki)
+#### [What it is?](https://github.com/HazilMohamed/plot-in-blender/wiki/What-it-is?)
+#### [Installation and Usage](https://github.com/HazilMohamed/plot-in-blender/wiki/Installation-and-Usage)
