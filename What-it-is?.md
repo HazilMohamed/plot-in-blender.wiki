@@ -1,2 +1,1 @@
-### What it is?
 The data visualization is an important factor in data analysis. For visualization, there is always room for improvement like virtual reality and 3-dimensional visualization. plot-in-blender is a data visualization tool for python which uses Blender for plotting the graphs. With help of Blender,we can use different types of shaders and simulations in Blender will make these plotting much better and understandable.
