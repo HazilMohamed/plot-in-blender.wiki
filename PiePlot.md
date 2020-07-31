@@ -1,4 +1,3 @@
-### PiePlot
 A pieplot (or a pie chart) is a circular statistical graphic, which is divided into slices to illustrate numerical proportion.
 
 Syntax
