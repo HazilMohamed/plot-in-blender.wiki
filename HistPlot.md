@@ -1,4 +1,3 @@
-### HistPlot
 A histplot is a graphical representation that organizes a group of data points into user-specified ranges.
 
 Syntax
