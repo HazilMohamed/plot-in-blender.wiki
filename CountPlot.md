@@ -1,4 +1,3 @@
-### CountPlot
 A countplot shows the counts of observations in each categorical bin using bars. Each entity of the categoric variable is represented as a bar. The size of the bar represents its count.
 
 Syntax:
