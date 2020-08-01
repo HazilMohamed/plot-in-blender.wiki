@@ -9,7 +9,7 @@ Keyword Arguments:
 x                   : The array of values passed by user. It must be of number data type.
 y                   : The array of categorical values respected to x array.           
 ```
-Example for using PiePlot:
+Example:
 ```python
 import plotinblender as bl
 
@@ -17,3 +17,4 @@ x = [6,3,1,5,9]
 y = ["May","February","December","September","August"]
 bl.pieplot(x, y)
 ```
+<p align="center"><img src="https://raw.githubusercontent.com/HazilMohamed/plot-in-blender/master/res/wiki/pieplot.png"></p>
