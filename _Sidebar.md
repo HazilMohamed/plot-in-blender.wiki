@@ -2,7 +2,7 @@
 #### [Home](https://github.com/HazilMohamed/plot-in-blender/wiki)
 #### [What it is?](https://github.com/HazilMohamed/plot-in-blender/wiki/What-it-is%3F)
 #### [Installation and Usage](https://github.com/HazilMohamed/plot-in-blender/wiki/Installation-and-Usage)
-#### Plots
+#### [Plots](https://github.com/HazilMohamed/plot-in-blender/wiki/Plots)
  - ##### [BarPlot](https://github.com/HazilMohamed/plot-in-blender/wiki/BarPlot)
  - ##### [CountPlot](https://github.com/HazilMohamed/plot-in-blender/wiki/CountPlot)
  - ##### [HistPlot](https://github.com/HazilMohamed/plot-in-blender/wiki/HistPlot)
